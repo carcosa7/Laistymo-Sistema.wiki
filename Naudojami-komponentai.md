@@ -1,7 +1,7 @@
 Sistemoje naudojami komponentai:
 
 1. Temperatūros jutiklis 18B20
-![Sensorius](https://ibb.co/HqWz0K5)
+![](https://ibb.co/HqWz0K5)
 2. Dirvos drėgnumo matavimo modulis
 
 3. Uno R3 pagrindinė plokštė
