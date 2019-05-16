@@ -1,4 +1,4 @@
-Sistemoje naudojami komponentai:
+# Sistemoje naudojami komponentai:
 
 1. Temperatūros jutiklis 18B20
 ![](https://ibb.co/HqWz0K5)
